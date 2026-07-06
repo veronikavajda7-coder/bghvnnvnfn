@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no">
+<title>Ніка &amp; Артем — Наша історія</title>
+<meta name="description" content="Наша історія кохання">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Parisienne&family=Poppins:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= CUSTOM CURSOR (desktop only) ================= -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ================= BACKGROUND LAYERS ================= -->
+<div class="bg-scene">
+  <div class="bg-glow bg-glow--1"></div>
+  <div class="bg-glow bg-glow--2"></div>
+  <div class="bg-glow bg-glow--3"></div>
+  <div class="bg-grain"></div>
+  <div class="bg-vignette"></div>
+  <canvas id="fx-canvas"></canvas>
+</div>
+
+<!-- ================= LOADING SCREEN ================= -->
+<div class="loader" id="loader">
+  <div class="loader-heart">
+    <svg viewBox="0 0 100 90" class="loader-heart-svg">
+      <path d="M50 85 C20 60, 2 40, 2 22 C2 6, 16 -2, 28 4 C38 9, 46 18, 50 26 C54 18, 62 9, 72 4 C84 -2, 98 6, 98 22 C98 40, 80 60, 50 85 Z"/>
+    </svg>
+  </div>
+  <p class="loader-text">Відкриваємо нашу історію<span class="loader-dots"><span>.</span><span>.</span><span>.</span></span></p>
+</div>
+
+<!-- ================= MAIN SCENE ================= -->
+<main class="scene" id="scene">
+
+  <header class="intro-header" id="introHeader">
+    <p class="eyebrow">Ніка &amp; Артем</p>
+    <h1 class="intro-title">Наша <span>історія</span></h1>
+    <p class="intro-hint">Торкніться книги, щоб почати гортати</p>
+  </header>
+
+  <!-- ================= BOOK ================= -->
+  <div class="book-wrap" id="bookWrap">
+    <div class="book" id="book">
+
+      <!-- PAGE 0 — PROLOGUE -->
+      <section class="page page--prologue" data-page="0">
+        <div class="page-face page-face--front">
+          <div class="paper-texture"></div>
+          <div class="page-inner">
+            <p class="page-eyebrow">00 · зізнання</p>
+            <svg class="prologue-heart" viewBox="0 0 60 54"><path d="M30 51 C12 36, 1 24, 1 13 C1 3, 10 -1, 17 2 C23 5, 28 11, 30 15 C32 11, 37 5, 43 2 C50 -1, 59 3, 59 13 C59 24, 48 36, 30 51 Z"/></svg>
+            <p class="prologue-text">
+              Я любила тебе ще тоді, коли ми були в одній групі в санаторії —
+              просто боялася тобі в цьому зізнатися.
+            </p>
+            <p class="prologue-sign">і ось до чого ми дійшли...</p>
+          </div>
+        </div>
+        <div class="page-face page-face--back">
+          <div class="paper-texture"></div>
+        </div>
+      </section>
+
+      <!-- PAGE 1 — COVER -->
+      <section class="page page--cover" data-page="1">
+        <div class="page-face page-face--front">
+          <div class="cover-frame">
+            <img src="images/cover.jpg" alt="Ніка і Артем" class="cover-photo">
+            <div class="cover-shade"></div>
+            <div class="cover-content">
+              <div class="cover-duo">
+                <img src="images/avatar1.jpg" alt="Ніка" class="cover-duo__avatar">
+                <svg class="cover-duo__heart" viewBox="0 0 60 54"><path d="M30 51 C12 36, 1 24, 1 13 C1 3, 10 -1, 17 2 C23 5, 28 11, 30 15 C32 11, 37 5, 43 2 C50 -1, 59 3, 59 13 C59 24, 48 36, 30 51 Z"/></svg>
+                <img src="images/avatar2.jpg" alt="Артем" class="cover-duo__avatar">
+              </div>
+              <p class="cover-eyebrow">книга спогадів</p>
+              <h2 class="cover-title">Ніка <span class="amp">&amp;</span> Артем</h2>
+              <p class="cover-sub">відкрий, щоб почати</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-face page-face--back">
+          <div class="paper-texture"></div>
+        </div>
+      </section>
+
+      <!-- PAGE 1 — COUNTER -->
+      <section class="page" data-page="2">
+        <div class="page-face page-face--front">
+          <div class="paper-texture"></div>
+          <div class="page-inner">
+            <p class="page-eyebrow">02 · відлік</p>
+            <h3 class="page-title">Кожен день ближче</h3>
+            <div class="framed-shot">
+              <img src="images/counter.jpg" alt="Лічильник днів" class="framed-shot__img">
+            </div>
+            <p class="page-caption">10 днів — і це лише перша сторінка нашої довгої історії кохання</p>
+          </div>
+        </div>
+        <div class="page-face page-face--back">
+          <div class="paper-texture"></div>
+        </div>
+      </section>
+
+      <!-- PAGE 2 — AVATARS -->
+      <section class="page" data-page="3">
+        <div class="page-face page-face--front">
+          <div class="paper-texture"></div>
+          <div class="page-inner">
+            <p class="page-eyebrow">03 · двоє</p>
+            <h3 class="page-title">Разом з першого дня</h3>
+            <div class="duo">
+              <div class="duo-avatar">
+                <img src="images/avatar1.jpg" alt="Ніка">
+                <span class="duo-name">Ніка</span>
+              </div>
+              <svg class="duo-heart" viewBox="0 0 60 54"><path d="M30 51 C12 36, 1 24, 1 13 C1 3, 10 -1, 17 2 C23 5, 28 11, 30 15 C32 11, 37 5, 43 2 C50 -1, 59 3, 59 13 C59 24, 48 36, 30 51 Z"/></svg>
+              <div class="duo-avatar">
+                <img src="images/avatar2.jpg" alt="Артем">
+                <span class="duo-name">Артем</span>
+              </div>
+            </div>
+            <p class="page-caption">Два імені, одна історія, одне серце на двох</p>
+          </div>
+        </div>
+        <div class="page-face page-face--back">
+          <div class="paper-texture"></div>
+        </div>
+      </section>
+
+      <!-- PAGE 3 — CHAT -->
+      <section class="page" data-page="4">
+        <div class="page-face page-face--front">
+          <div class="paper-texture"></div>
+          <div class="page-inner">
+            <p class="page-eyebrow">04 · слова</p>
+            <h3 class="page-title">Кожне слово важливе</h3>
+            <div class="phone-frame">
+              <img src="images/chat1.jpg" alt="Переписка" class="phone-frame__img">
+            </div>
+            <p class="page-caption">Найкращі слова — ті, що від тебе. Три слова, які змінюють все</p>
+          </div>
+        </div>
+        <div class="page-face page-face--back">
+          <div class="paper-texture"></div>
+        </div>
+      </section>
+
+      <!-- PAGE 4 — HEART MOMENT -->
+      <section class="page" data-page="5">
+        <div class="page-face page-face--front">
+          <div class="paper-texture"></div>
+          <div class="page-inner page-inner--full">
+            <p class="page-eyebrow">05 · момент</p>
+            <div class="full-shot">
+              <img src="images/heart.jpg" alt="Сердечко" class="full-shot__img">
+            </div>
+            <p class="page-caption">Маленький жест, який означає все — моє серце завжди з тобою</p>
+          </div>
+        </div>
+        <div class="page-face page-face--back">
+          <div class="paper-texture"></div>
+        </div>
+      </section>
+
+      <!-- PAGE 5 — LETTER -->
+      <section class="page" data-page="6">
+        <div class="page-face page-face--front">
+          <div class="paper-texture"></div>
+          <div class="page-inner">
+            <p class="page-eyebrow">06 · лист</p>
+            <h3 class="page-title">Тобі</h3>
+            <p class="letter-text">
+              Дякую, що ти поруч. За кожне «доброго ранку», за сміх у слухавці,
+              за спокій, який приходить разом із тобою. З тобою прості дні
+              стають особливими, а звичайні слова — найважливішими у світі.
+              Дякую за кожен дзвінок, за кожне «на добраніч», за те,
+              що ти завжди поруч, навіть коли між нами кілометри. Твоя усмішка —
+              це найкраще, що трапляється зі мною за день, а твоя турбота
+              нагадує, що любов не потребує великих слів — досить бути поруч.
+              Хочу, щоб попереду було ще багато спільних ранків, смішних
+              переписок і маленьких сердечок, які означають так багато.
+            </p>
+            <p class="letter-sign">— назавжди твоя історія</p>
+          </div>
+        </div>
+        <div class="page-face page-face--back">
+          <div class="paper-texture"></div>
+        </div>
+      </section>
+
+      <!-- PAGE 6 — FINAL -->
+      <section class="page page--final" data-page="7">
+        <div class="page-face page-face--front">
+          <div class="final-scene">
+            <div class="final-stars" id="finalStars"></div>
+            <p class="final-text" id="finalText">Дякую тобі за кожен день. Це лише початок нашої історії. Я люблю тебе.</p>
+            <div class="final-heart" id="finalHeart">
+              <svg viewBox="0 0 100 90"><path d="M50 85 C20 60, 2 40, 2 22 C2 6, 16 -2, 28 4 C38 9, 46 18, 50 26 C54 18, 62 9, 72 4 C84 -2, 98 6, 98 22 C98 40, 80 60, 50 85 Z"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="page-face page-face--back">
+          <div class="paper-texture"></div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- book base shadow -->
+    <div class="book-shadow"></div>
+  </div>
+
+  <!-- ================= NAV CONTROLS ================= -->
+  <nav class="book-nav" id="bookNav">
+    <button class="nav-btn nav-btn--prev" id="prevBtn" aria-label="Попередня сторінка">
+      <svg viewBox="0 0 24 24"><path d="M15 4 L7 12 L15 20"/></svg>
+    </button>
+    <div class="nav-dots" id="navDots"></div>
+    <button class="nav-btn nav-btn--next" id="nextBtn" aria-label="Наступна сторінка">
+      <svg viewBox="0 0 24 24"><path d="M9 4 L17 12 L9 20"/></svg>
+    </button>
+  </nav>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
